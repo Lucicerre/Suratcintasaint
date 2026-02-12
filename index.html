@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Surat Valentine — Saint Venus</title>
+  <meta name="description" content="Surat Valentine premium dari Saint Venus untuk wanita terindah sedunia."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #07060b;
+      --text: rgba(255,255,255,0.92);
+      --muted: rgba(255,255,255,0.72);
+      --muted2: rgba(255,255,255,0.55);
+      --gold: #f5d06f;
+      --rose: #ff5a8b;
+      --rose2:#ff2d6f;
+      --radius: 22px;
+    }
+
+    *{ box-sizing: border-box; }
+    html,body{ height:100%; }
+
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1000px 800px at 20% 0%, rgba(255,90,139,0.20), transparent 65%),
+                  radial-gradient(900px 900px at 80% 20%, rgba(245,208,111,0.15), transparent 60%),
+                  radial-gradient(1100px 900px at 50% 100%, rgba(140,90,255,0.18), transparent 70%),
+                  var(--bg);
+      color: var(--text);
+      overflow-x:hidden;
+    }
+
+    .bg-orbs{
+      position:fixed;
+      inset:0;
+      pointer-events:none;
+      z-index:-1;
+      filter: blur(20px);
+      opacity:0.9;
+    }
+
+    .orb{
+      position:absolute;
+      width: 380px;
+      height: 380px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(255,90,139,0.9), rgba(255,90,139,0.0) 65%);
+      animation: float 12s ease-in-out infinite;
+    }
+
+    .o1{ left:-120px; top:50px; }
+    .o2{
+      right:-140px; top:120px;
+      background: radial-gradient(circle at 30% 30%, rgba(245,208,111,0.8), rgba(245,208,111,0.0) 65%);
+      animation-duration: 14s;
+    }
+    .o3{
+      left:30%; bottom:-180px;
+      width:520px; height:520px;
+      background: radial-gradient(circle at 30% 30%, rgba(140,90,255,0.65), rgba(140,90,255,0.0) 70%);
+      animation-duration: 16s;
+    }
+
+    @keyframes float{
+      0%,100%{ transform: translateY(0) translateX(0) scale(1); }
+      50%{ transform: translateY(-30px) translateX(18px) scale(1.05); }
+    }
+
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:50;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding: 16px 22px;
+      background: rgba(0,0,0,0.28);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap: 12px;
+    }
+
+    .seal{
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display:grid;
+      place-items:center;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: rgba(0,0,0,0.92);
+      background: linear-gradient(135deg, var(--gold), rgba(255,255,255,0.75));
+      box-shadow: 0 14px 30px rgba(0,0,0,0.45);
+    }
+
+    .brand-title{
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      font-size: 15px;
+    }
+
+    .brand-sub{
+      font-size: 12px;
+      color: var(--muted2);
+      margin-top:2px;
+    }
+
+    .music-btn{
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 10px 14px;
+      cursor:pointer;
+      display:flex;
+      gap: 8px;
+      align-items:center;
+      transition: transform .15s ease, border .15s ease, background .15s ease;
+    }
+
+    .music-btn:hover{
+      transform: translateY(-1px);
+      border-color: rgba(255,255,255,0.26);
+      background: rgba(255,255,255,0.10);
+    }
+
+    .music-icon{
+      font-size: 15px;
+      color: var(--gold);
+    }
+
+    .container{
+      width: min(980px, 92vw);
+      margin: 26px auto 70px;
+    }
+
+    .paper{
+      position:relative;
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      border: 1px solid rgba(255,255,255,0.10);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.55);
+      overflow:hidden;
+    }
+
+    .paper-edge{
+      position:absolute;
+      inset:0;
+      background: radial-gradient(800px 500px at 20% 0%, rgba(255,90,139,0.16), transparent 70%),
+                  radial-gradient(800px 500px at 80% 20%, rgba(245,208,111,0.12), transparent 70%);
+      pointer-events:none;
+    }
+
+    .paper-inner{
+      position:relative;
+      padding: 48px 46px 34px;
+      backdrop-filter: blur(10px);
+    }
+
+    .stamp{
+      position:absolute;
+      top: 22px;
+      right: 22px;
+      border-radius: 18px;
+      padding: 10px 12px;
+      background: rgba(0,0,0,0.30);
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.45);
+      text-align:center;
+    }
+
+    .stamp-heart{
+      font-size: 18px;
+      color: var(--rose);
+      text-shadow: 0 0 18px rgba(255,90,139,0.45);
+    }
+
+    .stamp-text{
+      font-size: 11px;
+      color: var(--muted2);
+      margin-top:2px;
+    }
+
+    .headline{
+      font-family: "Playfair Display", serif;
+      font-size: clamp(28px, 4vw, 46px);
+      line-height: 1.12;
+      margin: 0 0 18px;
+      letter-spacing: 0.2px;
+    }
+
+    .highlight{
+      background: linear-gradient(90deg, rgba(255,90,139,0.95), rgba(245,208,111,0.9));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color: transparent;
+    }
+
+    .opening{
+      color: var(--muted);
+      font-size: 15.8px;
+      line-height: 1.8;
+      margin: 0 0 18px;
+    }
+
+    .name-slot{
+      font-weight: 600;
+      color: rgba(255,255,255,0.95);
+    }
+
+    .divider{
+      display:flex;
+      align-items:center;
+      gap: 14px;
+      margin: 24px 0;
+      opacity: 0.85;
+    }
+
+    .divider span{
+      height: 1px;
+      flex:1;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+    }
+
+    .divider i{
+      font-style: normal;
+      color: rgba(255,255,255,0.55);
+      font-size: 14px;
+    }
+
+    .letter{
+      color: rgba(255,255,255,0.88);
+      font-size: 15.8px;
+      line-height: 1.85;
+      margin: 0 0 18px;
+    }
+
+    blockquote{
+      margin: 20px 0 28px;
+      padding: 16px 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.04);
+      color: rgba(255,255,255,0.78);
+      line-height: 1.7;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+    }
+
+    .question{
+      margin-top: 12px;
+      padding: 18px 18px;
+      border-radius: 22px;
+      background: radial-gradient(800px 300px at 20% 0%, rgba(255,90,139,0.18), transparent 60%),
+                  rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.10);
+    }
+
+    .question h2{
+      margin:0 0 8px;
+      font-family: "Playfair Display", serif;
+      font-size: clamp(22px, 3vw, 32px);
+      letter-spacing: 0.2px;
+    }
+
+    .valentine{
+      font-family: "Great Vibes", cursive;
+      font-size: 1.25em;
+      color: var(--rose);
+      text-shadow: 0 0 18px rgba(255,90,139,0.55);
+      font-weight: 400;
+    }
+
+    .question .sub{
+      margin:0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .form-section{
+      margin-top: 22px;
+    }
+
+    .form-card{
+      border-radius: 22px;
+      padding: 18px;
+      background: rgba(0,0,0,0.25);
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 20px 55px rgba(0,0,0,0.45);
+    }
+
+    .form-title h3{
+      margin:0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+
+    .form-title p{
+      margin:6px 0 0;
+      color: var(--muted2);
+      line-height: 1.6;
+      font-size: 13px;
+    }
+
+    form{
+      margin-top: 16px;
+      display:grid;
+      gap: 12px;
+    }
+
+    label span{
+      display:block;
+      font-size: 12px;
+      color: var(--muted2);
+      margin-bottom: 6px;
+    }
+
+    input{
+      width:100%;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.05);
+      padding: 12px 14px;
+      color: rgba(255,255,255,0.92);
+      outline:none;
+      font-size: 14px;
+      transition: border .15s ease, transform .15s ease, background .15s ease;
+    }
+
+    input:focus{
+      border-color: rgba(245,208,111,0.55);
+      background: rgba(255,255,255,0.08);
+      transform: translateY(-1px);
+    }
+
+    small{
+      display:block;
+      margin-top: 6px;
+      color: rgba(255,255,255,0.48);
+      font-size: 11.5px;
+      line-height: 1.4;
+    }
+
+    .actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .btn{
+      border-radius: 999px;
+      padding: 12px 16px;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.05);
+      color: rgba(255,255,255,0.92);
+      cursor:pointer;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      transition: transform .15s ease, background .15s ease, border .15s ease;
+    }
+
+    .btn:hover{
+      transform: translateY(-1px);
+      background: rgba(255,255,255,0.08);
+      border-color: rgba(255,255,255,0.26);
+    }
+
+    .btn.primary{
+      border: none;
+      background: linear-gradient(90deg, var(--rose2), var(--gold));
+      color: rgba(0,0,0,0.85);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+    }
+
+    .btn.primary:hover{
+      filter: brightness(1.02);
+    }
+
+    .btn.ghost{
+      background: transparent;
+    }
+
+    .result{
+      margin-top: 10px;
+      min-height: 22px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.82);
+      line-height: 1.6;
+    }
+
+    .poems{
+      margin-top: 12px;
+    }
+
+    .poems h3{
+      font-family: "Playfair Display", serif;
+      font-size: 22px;
+      margin: 0 0 6px;
+    }
+
+    .poems-sub{
+      margin:0 0 18px;
+      color: var(--muted2);
+      line-height: 1.7;
+    }
+
+    .poem-grid{
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 14px;
+    }
+
+    .poem{
+      border-radius: 22px;
+      padding: 16px 16px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.10);
+      box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+    }
+
+    .poem h4{
+      margin:0;
+      font-size: 16px;
+      letter-spacing: 0.2px;
+    }
+
+    .meta{
+      margin-top: 4px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.55);
+    }
+
+    .poem p{
+      margin: 10px 0 0;
+      color: rgba(255,255,255,0.78);
+      line-height: 1.75;
+      font-size: 13.5px;
+    }
+
+    .letter-footer{
+      margin-top: 30px;
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-end;
+      gap: 20px;
+      flex-wrap:wrap;
+      border-top: 1px solid rgba(255,255,255,0.10);
+      padding-top: 18px;
+    }
+
+    .sig-text{
+      color: rgba(255,255,255,0.72);
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .sig-name{
+      font-family: "Great Vibes", cursive;
+      font-size: 38px;
+      color: rgba(255,255,255,0.95);
+      text-shadow: 0 0 20px rgba(255,90,139,0.35);
+    }
+
+    .tiny{
+      font-size: 11.5px;
+      color: rgba(255,255,255,0.50);
+    }
+
+    .wa-link{
+      display:inline-block;
+      text-decoration:none;
+      padding: 11px 16px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(37,211,102,1), rgba(245,208,111,1));
+      color: rgba(0,0,0,0.85);
+      font-weight: 700;
+      border: none;
+      box-shadow: 0 16px 34px rgba(0,0,0,0.35);
+      transition: transform .15s ease;
+    }
+    .wa-link:hover{ transform: translateY(-1px); }
+
+    @media (max-width: 780px){
+      .paper-inner{
+        padding: 42px 18px 30px;
+      }
+      .poem-grid{
+        grid-template-columns: 1fr;
+      }
+      .stamp{
+        position:relative;
+        top:auto;
+        right:auto;
+        margin-bottom: 14px;
+        width: fit-content;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb o1"></div>
+    <div class="orb o2"></div>
+    <div class="orb o3"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="seal">SV</span>
+      <div class="brand-text">
+        <div class="brand-title">Saint Venus</div>
+        <div class="brand-sub">A Love Letter • Valentine Edition</div>
+      </div>
+    </div>
+
+    <button class="music-btn" id="musicBtn" aria-label="Putar musik">
+      <span class="music-icon">♫</span>
+      <span class="music-label" id="musicLabel">Music</span>
+    </button>
+  </header>
+
+  <main class="container">
+    <section class="paper">
+      <div class="paper-edge"></div>
+
+      <div class="paper-inner">
+        <div class="stamp">
+          <div class="stamp-heart">❤</div>
+          <div class="stamp-text">With Love</div>
+        </div>
+
+        <h1 class="headline">
+          Untuk <span class="highlight">Wanita Terindah Sedunia</span>
+        </h1>
+
+        <p class="opening">
+          Di antara ribuan bintang yang jatuh, dan jutaan doa yang diam-diam kupanjatkan,
+          ada satu nama yang selalu pulang ke hatiku—<span class="name-slot" id="nameSlot">kamu</span>.
+        </p>
+
+        <div class="divider">
+          <span></span><i>✦</i><span></span>
+        </div>
+
+        <!-- SIMPLE PREMIUM TEXT -->
+        <p class="letter">
+          Aku tidak ingin menulis terlalu banyak.
+          <br><br>
+          Aku hanya ingin kamu tahu...
+          sejak kamu hadir, semuanya terasa lebih indah.
+          <br><br>
+          Kalau kamu mengizinkan,
+          aku ingin terus ada di dekatmu.
+        </p>
+
+        <blockquote>
+          “Aku tidak mencari cinta yang sempurna.
+          Aku hanya ingin cinta yang tulus, dan memilih untuk tetap tinggal.”
+        </blockquote>
+
+        <div class="question">
+          <h2>
+            Apakah kamu mau jadi <span class="valentine">Valentine</span> ku?
+          </h2>
+          <p class="sub">
+            Kalau kamu mau... izinkan aku menjaga kamu dengan caraku sendiri.
+          </p>
+        </div>
+
+        <section class="form-section" id="daftar">
+          <div class="form-card">
+            <div class="form-title">
+              <h3>Daftar Valentine</h3>
+              <p>Isi nama dan nomor WhatsApp kamu yaa 💌</p>
+            </div>
+
+            <form id="valentineForm" autocomplete="on">
+              <label>
+                <span>Nama</span>
+                <input required type="text" name="nama" id="nama" placeholder="Masukkan nama kamu..." />
+              </label>
+
+              <label>
+                <span>Nomor WhatsApp</span>
+                <input required type="tel" name="wa" id="wa" placeholder="Contoh: 6281234567890" inputmode="numeric" />
+                <small>Gunakan format internasional (62...), tanpa tanda +</small>
+              </label>
+
+              <div class="actions">
+                <button type="submit" class="btn primary">
+                  Kirim Jawaban ❤
+                </button>
+                <button type="button" class="btn ghost" id="btnMaybe">
+                  Aku Malu 😳
+                </button>
+              </div>
+
+              <div class="result" id="resultBox" aria-live="polite"></div>
+            </form>
+          </div>
+        </section>
+
+        <div class="divider">
+          <span></span><i>❦</i><span></span>
+        </div>
+
+        <section class="poems">
+          <h3>Puisi Cinta dari Indonesia</h3>
+          <p class="poems-sub">
+            Beberapa bait yang pernah membuat Indonesia jatuh cinta.
+          </p>
+
+          <div class="poem-grid">
+            <article class="poem">
+              <h4>Aku Ingin</h4>
+              <div class="meta">Sapardi Djoko Damono</div>
+              <p>
+                Aku ingin mencintaimu dengan sederhana<br/>
+                dengan kata yang tak sempat diucapkan kayu kepada api<br/>
+                yang menjadikannya abu.
+              </p>
+              <p>
+                Aku ingin mencintaimu dengan sederhana<br/>
+                dengan isyarat yang tak sempat disampaikan awan kepada hujan<br/>
+                yang menjadikannya tiada.
+              </p>
+            </article>
+
+            <article class="poem">
+              <h4>Padamu Jua (Potongan)</h4>
+              <div class="meta">Amir Hamzah</div>
+              <p>
+                Habis kikis<br/>
+                segala cintaku hilang terbang<br/>
+                pulang kembali aku padamu<br/>
+                seperti dahulu.
+              </p>
+            </article>
+
+            <article class="poem">
+              <h4>Senja di Pelabuhan Kecil (Potongan)</h4>
+              <div class="meta">Chairil Anwar</div>
+              <p>
+                Ini kali tidak ada yang mencari cinta<br/>
+                di antara gudang, rumah tua, pada cerita<br/>
+                tiang serta temali. Kapal, perahu tiada berlaut.
+              </p>
+            </article>
+
+            <article class="poem">
+              <h4>Doa (Potongan)</h4>
+              <div class="meta">Chairil Anwar</div>
+              <p>
+                Tuhanku<br/>
+                dalam termangu<br/>
+                aku masih menyebut nama-Mu<br/>
+                biarpun susah sungguh.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <footer class="letter-footer">
+          <div class="signature">
+            <div class="sig-text">Dengan sepenuh hati,</div>
+            <div class="sig-name">Saint Venus</div>
+          </div>
+
+          <div class="tiny">
+            © <span id="year"></span> • Saint Venus • Made with ❤
+          </div>
+        </footer>
+
+      </div>
+    </section>
+  </main>
+
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const form = document.getElementById("valentineForm");
+    const resultBox = document.getElementById("resultBox");
+    const yearEl = document.getElementById("year");
+    const nameSlot = document.getElementById("nameSlot");
+    const btnMaybe = document.getElementById("btnMaybe");
+
+    const musicBtn = document.getElementById("musicBtn");
+    const bgMusic = document.getElementById("bgMusic");
+    const musicLabel = document.getElementById("musicLabel");
+
+    // Nomor WhatsApp kamu (Saint Venus)
+    const SAINT_VENUS_WA = "6282214393026";
+
+    yearEl.textContent = new Date().getFullYear();
+
+    // Music toggle
+    let isPlaying = false;
+    musicBtn.addEventListener("click", async () => {
+      try{
+        if(!isPlaying){
+          await bgMusic.play();
+          isPlaying = true;
+          musicLabel.textContent = "On";
+        }else{
+          bgMusic.pause();
+          isPlaying = false;
+          musicLabel.textContent = "Music";
+        }
+      }catch(err){
+        alert("Browser memblokir autoplay. Klik tombol music sekali lagi ya 💗");
+      }
+    });
+
+    // Update name slot while typing
+    document.getElementById("nama").addEventListener("input", (e) => {
+      const val = e.target.value.trim();
+      nameSlot.textContent = val.length ? val : "kamu";
+    });
+
+    // Normalize WhatsApp format
+    function normalizeWA(input){
+      let wa = input.replace(/\s+/g, "").replace(/[^0-9]/g, "");
+      if(wa.startsWith("0")){
+        wa = "62" + wa.slice(1);
+      }
+      return wa;
+    }
+
+    function isValidWA(wa){
+      return /^62[0-9]{8,15}$/.test(wa);
+    }
+
+    function showMessage(msg){
+      resultBox.innerHTML = msg;
+    }
+
+    btnMaybe.addEventListener("click", () => {
+      showMessage("Hehe gapapa... aku tetap nunggu jawaban kamu pelan-pelan ya 😳💗");
+    });
+
+    // Submit
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      const nama = document.getElementById("nama").value.trim();
+      const waRaw = document.getElementById("wa").value.trim();
+      const wa = normalizeWA(waRaw);
+
+      if(!nama){
+        showMessage("Nam
